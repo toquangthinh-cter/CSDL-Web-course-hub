@@ -2,8 +2,10 @@
 
 ## 1. Spec / Implementation
 
-* **Branch / PR / Commit:**
+* **Branch / PR / Reviewer / Commit:**
   * Nhánh phát triển: `week07-release-candidate` (tạo từ nhánh Buổi 6)
+  * Pull Request & Reviewer: PR tới nhánh tích hợp chính (Reviewer: **Thắng**)
+  * Commit hash: `342c163`
   * Tag phát hành: `v0.7.0-rc1` (sau khi merge vào `main`)
   * Tệp đặc tả: `docs/feature_spec_week07.md`
 * **Feature & Acceptance Criteria (`AC1`..`AC6`):**
@@ -62,6 +64,7 @@
 ## 4. Release / Demo & Hướng dẫn dựng lại
 
 * **URL Local (Docker Compose):** `http://127.0.0.1:8080` (API docs nội bộ: `http://127.0.0.1:8000/docs`)
+* **Bản phát hành ứng viên:** Commit `342c163` · Tag `v0.7.0-rc1` (Reviewer: Thắng)
 * **Known Issues / Giới hạn kỹ thuật:**
   * Cơ chế lọc hiện tại thực hiện ở tầng ứng dụng (Python) sau khi tải toàn bộ danh sách lớp từ PostgreSQL. Với dữ liệu lớn trong môi trường production, cần đẩy điều kiện `WHERE` (dùng parameterized query) và phân trang (`LIMIT`/`OFFSET`) xuống câu lệnh SQL.
   * PostgreSQL phục vụ thực hành vẫn đang chạy trực tiếp trên máy host.
